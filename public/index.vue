@@ -28,7 +28,7 @@ const isGreen = ref(false)
                 <RouterLink to="/about">about</RouterLink>
                 <RouterLink to="/contact">contact</RouterLink>
                 <RouterLink to="/service">service</RouterLink>
-                <RouterLink to="aa/">aa</RouterLink>
+               
             </nav>
             <button class="nav-toggle" aria-label="Menu">☰</button>
         </div>
