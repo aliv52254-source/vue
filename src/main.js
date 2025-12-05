@@ -1,6 +1,5 @@
-import "../src/publicc/style.css"
+import { createApp } from 'vue'
+import App from '../src/App.vue'
+import router from '../src/router/index'
 
-import { createApp, useAttrs } from 'vue'
-import App from './App.vue'
-import router from "./router/index"
 createApp(App).use(router).mount('#app')

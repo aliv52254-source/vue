@@ -1,10 +1,6 @@
-<script setup>
-</script>
 <template>
-    <div>
-        <RouterView></RouterView>
-        
-    </div>
+
+  <main>
+    <router-view></router-view>
+  </main>
 </template>
-<style scoped>
-</style>    
